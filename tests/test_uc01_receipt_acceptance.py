@@ -520,7 +520,7 @@ def test_ollama_cannot_overwrite_sane_spusu_merchant_or_amount_with_bad_values(m
         return {
             "merchant": "Wien",
             "receipt_date": "2026-04-01",
-            "amount": 92.50,
+            "amount": 12.00,
             "currency": "EUR",
             "tax_amount": 1.65,
             "payment_method": None,

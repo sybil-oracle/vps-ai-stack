@@ -580,6 +580,8 @@ def _apply_ollama_values(response: dict[str, Any], ollama_values: dict[str, Any]
     sane_deterministic_merchant = _is_sane_deterministic_merchant(raw_text, heuristic_merchant)
     if sane_deterministic_merchant:
         ollama_values["merchant"] = heuristic_merchant
+        if heuristic_amount is not None:
+            ollama_values["amount"] = heuristic_amount
 
     for key in ("merchant", "receipt_date", "amount", "currency"):
         if key in ollama_values and ollama_values[key] is not None:
